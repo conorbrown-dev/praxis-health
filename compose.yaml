@@ -1,0 +1,7 @@
+﻿services:
+  praxiswellness:
+    image: praxiswellness
+    build:
+      context: .
+      dockerfile: PraxisWellness/Dockerfile
+
